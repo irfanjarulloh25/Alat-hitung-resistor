@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+        <div class="resistor">
+            <div id="band1" class="band" style="background-color: #FFf;"></div> 
+            <div id="band2" class="band" style="background-color: #FFF;"></div>
+            <div id="band3" class="band" style="background-color: #fff;"></div> 
+            <div id="band4" class="band" style="background-color: #fff;"></div> 
+        </div>          
+        
+
+      <div class="container">
+        <h1>Hitung Nilai Resistor</h1>
+        <div class="color-selector">
+            <label for="color1">Band 1:</label>
+            <select id="color1">
+                <option value="hitam">Hitam</option>
+            <option value="coklat">Coklat</option>
+            <option value="merah">Merah</option>
+            <option value="orange">Orange</option>
+            <option value="kuning">Kuning</option>
+            <option value="hijau">Hijau</option>
+            <option value="biru">Biru</option>
+            <option value="ungu">Ungu</option>
+            <option value="abu-abu">Abu-abu</option>
+            <option value="putih">Putih</option>
+            <option value="emas">Emas</option>
+            <option value="perak">Perak</option>
+            <option value="pink">Pink</option>
+                <!-- tambahkan opsi untuk semua warna -->
+            </select>
+            
+            <label for="color2">Band 2:</label>
+            <select id="color2">
+                <option value="hitam">Hitam</option>
+            <option value="coklat">Coklat</option>
+            <option value="merah">Merah</option>
+            <option value="orange">Orange</option>
+            <option value="kuning">Kuning</option>
+            <option value="hijau">Hijau</option>
+            <option value="biru">Biru</option>
+            <option value="ungu">Ungu</option>
+            <option value="abu-abu">Abu-abu</option>
+            <option value="putih">Putih</option>
+            <option value="emas">Emas</option>
+            <option value="perak">Perak</option>
+            <option value="pink">Pink</option>
+                <!-- tambahkan opsi untuk semua warna -->
+            </select>
+            
+            <label for="color3">Band 3:</label>
+            <select id="color3">
+                <option value="hitam">Hitam</option>
+            <option value="coklat">Coklat</option>
+            <option value="merah">Merah</option>
+            <option value="orange">Orange</option>
+            <option value="kuning">Kuning</option>
+            <option value="hijau">Hijau</option>
+            <option value="biru">Biru</option>
+            <option value="ungu">Ungu</option>
+            <option value="abu-abu">Abu-abu</option>
+            <option value="putih">Putih</option>
+            <option value="emas">Emas</option>
+            <option value="perak">Perak</option>
+            <option value="pink">Pink</option>
+                <!-- tambahkan opsi untuk semua warna -->
+            </select>
+            
+            <label for="color4">Band 4 (Toleransi):</label>
+            <select id="color4">
+                <option value="hitam">Hitam</option>
+            <option value="coklat">Coklat</option>
+            <option value="merah">Merah</option>
+            <option value="orange">Orange</option>
+            <option value="kuning">Kuning</option>
+            <option value="hijau">Hijau</option>
+            <option value="biru">Biru</option>
+            <option value="ungu">Ungu</option>
+            <option value="abu-abu">Abu-abu</option>
+            <option value="putih">Putih</option>
+            <option value="emas">Emas</option>
+            <option value="perak">Perak</option>
+            <option value="pink">Pink</option>
+                <!-- tambahkan opsi untuk semua warna -->
+            </select>
+            
+            <button onclick="hitungNilaiResistor()">Hitung Nilai</button>
+        </div>
+        <!-- <div id="result"></div> -->
+
+        <label for="resistance">RESISTANCE</label>
+        <input type="text" id="resistance" >
+        <!-- <label for="resistance">ohms</label> -->
+
+        <label for="tolerance">TOLERANCE</label>
+        <input type="text" id="tolerance">
+       
+        <label for="minimum">MINIMUM</label>
+        <input type="text" id="minimum">
+
+        <label for="maximum">MAXIMUM</label>
+        <input type="text" id="maximum">
+    </div>
+
+
+    <script src="main.js"></script>
+</body>
+</html>
